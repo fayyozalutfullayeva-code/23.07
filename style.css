@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body{
+    background: linear-gradient(160deg, #16213e 0%, #0d3b3e 55%, #0a2a2d 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+h2{
+    text-align: center;
+    font-size: 40px;
+    color: aliceblue;
+    margin-bottom: 50px;
+    padding-top: 40px;
+    letter-spacing: 0.02em;
+}
+.box{
+    width: 400px;
+    height: 420px;
+    background-color: rgb(179, 207, 207);
+    border-radius: 15px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    box-shadow: 0 25px 60px -15px rgba(0,0,0,0.55), 0 0 0 1px rgba(212,175,55,0.25);
+}
+.frome{
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1.5px solid #cfc7ab;
+    font-weight: bold;
+    cursor: pointer;
+}
+.too{
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1.5px solid #cfc7ab;
+    font-weight: bold;
+    cursor: pointer;
+}
+.frome:focus, .too:focus{
+    outline: none;
+    border-color: #1b6e6b;
+}
+.two{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+.text{
+    width: 200px;
+    height: 40px;
+    margin-left: 25%;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1.5px solid #cfc7ab;
+    text-align: center;
+    font-size: 16px;
+}
+.text:focus{
+    outline: none;
+    border-color: #1b6e6b;
+}
+.btn{
+    width: 160px;
+    height: 42px;
+    margin-left: 30%;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(120deg, #1b6e6b 0%, #0d3b3e 100%);
+    color: white;
+    font-weight: bold;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px -6px rgba(13,59,62,0.55);
+    transition: transform .12s ease;
+}
+.btn:hover{
+    transform: translateY(-1px);
+}
+.btn:disabled{
+    opacity: 0.65;
+    cursor: progress;
+}
+.opt{
+    background-color: beige;
+    color: black;
+}
+h3{
+    text-align: center;
+    font-size: 26px;
+    padding: 0 15px;
+}
+h3.error{
+    color: #b3452e;
+    font-size: 16px;
+    font-weight: normal;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <h2>Валюта</h2>
+
+    <div class="box">
+
+
+        <div class="two">
+            <select class="frome" id="from">
+                <option class="opt" value="UZS">UZS</option>
+                <option class="opt" value="USD">USD</option>
+                <option class="opt" value="EUR">EUR</option>
+                <option class="opt" value="RUB">RUB</option>
+                <option class="opt" value="GBP">GBP</option>
+                <option class="opt" value="KZT">KZT</option>
+                <option class="opt" value="TRY">TRY</option>
+                <option class="opt" value="JPY">JPY</option>
+                <option class="opt" value="CNY">CNY</option>
+            </select>
+
+
+            <select class="too" id="to">
+                <option class="opt" value="UZS">UZS</option>
+                <option class="opt" value="USD">USD</option>
+                <option class="opt" value="EUR">EUR</option>
+                <option class="opt" value="RUB">RUB</option>
+                <option class="opt" value="GBP">GBP</option>
+                <option class="opt" value="KZT">KZT</option>
+                <option class="opt" value="TRY">TRY</option>
+                <option class="opt" value="JPY">JPY</option>
+                <option class="opt" value="CNY">CNY</option>
+            </select>
+        </div>
+
+        <input class="text" type="text" id="amount" placeholder="Summa" value="1">
+
+        <button class="btn" id="convertBtn" onclick="convertCurrency()">Конвертировать</button>
+        <h3 id="result"></h3>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
